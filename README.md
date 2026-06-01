@@ -125,18 +125,7 @@ The proposed Hybrid Ensemble Model demonstrated superior performance compared to
 - F1 Score
 - Confusion Matrix
 
-### Sample Results
 
-| Model | Accuracy |
-|---------|---------|
-| Simple CNN | XX.XX% |
-| MobileNetV2 | XX.XX% |
-| ResNet50 | XX.XX% |
-| Hybrid Ensemble | XX.XX% |
-
-> Replace XX.XX with your actual experimental results.
-
----
 
 ## Confusion Matrices
 
